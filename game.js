@@ -631,3 +631,4 @@ function startEdit(world, platforms) {
 }
 
 window.run = run;
+run('play');
