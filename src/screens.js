@@ -155,6 +155,10 @@ const dfUrl = new URL('../assets/7aaa0428c5204d6dbd3cdc9c788ea1c8.webp', import.
     scr.className = 'rq-screen';
     scr.innerHTML = `
       <div class="rq-card">
+        <div style="display:flex;justify-content:center;align-items:center;gap:16px;background:#fff;border-radius:20px;padding:12px 18px">
+          <img src="${gdgUrl}" style="height:40px;width:auto" alt="GDG">
+          <img src="${dfUrl}" style="height:44px;width:auto" alt="DevFest">
+        </div>
         <h2 class="rq-title">تسجيل اللاعب</h2>
         <p class="rq-sub">أدخل اسمك أو لقبك للمنافسة في الحدث</p>
         <input class="rq-input" id="nickInput" maxlength="24" placeholder="مثال: بطل الكود" value="${profile.nickname || ''}">
