@@ -134,12 +134,26 @@ export function createFlagTexture() {
 }
 
 export function loadAssetTexture(assetId) {
-  const asset = window.lib && lib.getAsset ? lib.getAsset(assetId) : null;
-  const url = asset && asset.url;
+  const localAssets = {
+    gdg_logo: new URL('../assets/44dfa3f28cf747dea77426d1e48d9a72.webp', import.meta.url).href,
+    devfest_logo: new URL('../assets/7aaa0428c5204d6dbd3cdc9c788ea1c8.webp', import.meta.url).href,
+  };
+
+  const asset = window.lib && window.lib.getAsset
+    ? window.lib.getAsset(assetId)
+    : null;
+
+  const url = localAssets[assetId] || (asset && asset.url);
   if (!url) return null;
+
   const loader = new THREE.TextureLoader();
   loader.setCrossOrigin('anonymous');
+
   const tex = loader.load(url);
-  if ('SRGBColorSpace' in THREE) tex.colorSpace = THREE.SRGBColorSpace;
+
+  if ('SRGBColorSpace' in THREE) {
+    tex.colorSpace = THREE.SRGBColorSpace;
+  }
+
   return tex;
 }
