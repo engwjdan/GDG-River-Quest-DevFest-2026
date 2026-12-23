@@ -1,0 +1,16 @@
+{
+  "physics": {
+    "moveSpeed": 6,
+    "jumpSpeed": 9,
+    "gravity": 24
+  },
+  "competition": {
+    "status": "active",
+    "durationMinutes": 45
+  },
+  "persistent_storage_config": {
+    "leaderboard": {
+      "sort_ascending": false
+    }
+  }
+}
