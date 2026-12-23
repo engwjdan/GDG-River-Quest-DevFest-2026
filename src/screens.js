@@ -48,8 +48,8 @@ export function createScreens(root, actions) {
   wrap.className = 'rq-wrap';
   root.appendChild(wrap);
 
-  const gdgUrl = window.lib && lib.getAsset ? (lib.getAsset('gdg_logo')?.url || '') : '';
-  const dfUrl = window.lib && lib.getAsset ? (lib.getAsset('devfest_logo')?.url || '') : '';
+ const gdgUrl = new URL('../assets/44dfa3f28cf747dea77426d1e48d9a72.webp', import.meta.url).href;
+const dfUrl = new URL('../assets/7aaa0428c5204d6dbd3cdc9c788ea1c8.webp', import.meta.url).href;
 
   let toastTimer = null;
 
